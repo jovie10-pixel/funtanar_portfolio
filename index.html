@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funtanar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <h1 class="hero-bg-title">Portfolio</h1>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="stack-tags">
+          <span>BSIT</span>
+          <span>WEB</span>
+          <span>DEV</span>
+        </p>
+        <div class="hero-socials">
+          <a href="https://github.com/jovie10-pixel" target="_blank">GitHub</a>
+          <a href="mailto:your.email@example.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <!-- Replace src with your own photo in assets/ -->
+        <img src="assets/profile.jpg" alt="Profile Photo" />
+      </div>
+
+      <div class="hero-right">
+        <p class="hero-name">FUNTANAR</p>
+        <h2 class="hero-role">WEB<br><span>DEV</span></h2>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ABOUT & WORKFLOW / SKILLS (2-Column Editorial Grid) -->
+    <section class="grid-two">
+      <article class="card about-card">
+        <h3 class="section-title">About Me</h3>
+        <p>
+          I am a BSIT student passionate about building clean, functional, and user-friendly web applications. 
+          I enjoy turning ideas into working systems—from designing the interface to handling databases and backend logic.
+        </p>
+        <p>
+          Currently focused on sharpening my full-stack web development skills and building practical projects for school, personal growth, and future OJT opportunities.
+        </p>
+      </article>
+
+      <article class="card workflow-card">
+        <h3 class="section-title">Skills &amp; Process</h3>
+        <div class="steps-grid">
+          <div class="step">
+            <span class="pill">01</span>
+            <div>
+              <h4>Frontend</h4>
+              <p>HTML, CSS, JavaScript, Responsive UI</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="pill">02</span>
+            <div>
+              <h4>Backend</h4>
+              <p>PHP, MySQL, CRUD Systems</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="pill">03</span>
+            <div>
+              <h4>Tools</h4>
+              <p>Git, GitHub, VS Code, XAMPP</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="pill">04</span>
+            <div>
+              <h4>Goal</h4>
+              <p>Open for OJT &amp; collaborations</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="projects-section">
+      <h3 class="section-title">Selected Projects</h3>
+      <div class="grid-two">
+        <article class="card project-card">
+          <div class="project-thumb">
+            <!-- Add a screenshot in assets/livestock.png later -->
+            <span>Project Screenshot</span>
+          </div>
+          <div class="project-info">
+            <h4>Livestock Pro</h4>
+            <p>A web-based management system built to track and organize livestock records efficiently.</p>
+            <div class="tags">
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>HTML/CSS</span>
+            </div>
+            <a class="project-link" href="https://github.com/jovie10-pixel" target="_blank">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-thumb">
+            <span>Project Screenshot</span>
+          </div>
+          <div class="project-info">
+            <h4>Personal Portfolio</h4>
+            <p>An editorial cream-themed portfolio designed to showcase my BSIT projects, skills, and progress.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a class="project-link" href="https://github.com/jovie10-pixel/funtanar_portfolio" target="_blank">View on GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT / COLLABORATION -->
+    <section class="card contact-card">
+      <div class="contact-left">
+        <h3 class="section-title">Let's Connect</h3>
+        <p>Looking for an intern, collaborator, or someone to build a clean website? Feel free to reach out.</p>
+        <div class="contact-actions">
+          <a class="btn-primary" href="mailto:your.email@example.com">Send Email</a>
+          <a class="btn-outline" href="https://github.com/jovie10-pixel" target="_blank">GitHub Profile</a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <p class="signature">Funtanar</p>
+        <p class="subtext">BSIT Student • Web Developer</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Funtanar. Built with HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
