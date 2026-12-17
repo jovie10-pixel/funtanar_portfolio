@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Funtanar — Portfolio</title>
+  <title>Jovelyn B. Funtanar — BSIT Portfolio</title>
+  <meta name="description" content="Portfolio of Jovelyn B. Funtanar, BSIT student at Bicol University. Database, IT support and web development projects." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -11,145 +12,181 @@
 </head>
 <body>
 
-  <!-- HERO SECTION -->
-  <header class="hero">
-    <h1 class="hero-bg-title">Portfolio</h1>
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" aria-label="Main">
+    <a class="nav-brand" href="#top">J. Funtanar</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-    <div class="hero-content">
+  <!-- ========== HERO ========== -->
+  <header class="hero" id="top">
+    <h1 class="hero-title" aria-label="Portfolio">Portfolio</h1>
+
+    <div class="hero-grid">
       <div class="hero-left">
-        <p class="stack-tags">
-          <span>BSIT</span>
-          <span>WEB</span>
-          <span>DEV</span>
-        </p>
-        <div class="hero-socials">
-          <a href="https://github.com/jovie10-pixel" target="_blank">GitHub</a>
-          <a href="mailto:your.email@example.com">Email</a>
-        </div>
+        <p class="hero-name">Jovelyn B. <em>Funtanar</em></p>
+        <p class="hero-role">BSIT Student<br>Aspiring IT Support, Database Administrator &amp; Web Developer</p>
       </div>
 
+      <!-- Arched profile photo. Put your photo at assets/profile.jpg -->
       <div class="hero-photo">
-        <!-- Replace src with your own photo in assets/ -->
-        <img src="assets/profile.jpg" alt="Profile Photo" />
+        <img src="assets/profile.jpg" alt="Portrait of Jovelyn Funtanar"
+             onerror="this.remove()" />
+        <span class="hero-photo-fallback" aria-hidden="true">JF</span>
       </div>
 
       <div class="hero-right">
-        <p class="hero-name">FUNTANAR</p>
-        <h2 class="hero-role">WEB<br><span>DEV</span></h2>
+        <p>Bicol University, College of Science<br>Legazpi City</p>
+        <div class="hero-links">
+          <a href="#projects">See projects</a>
+          <a href="#contact">Get in touch</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="container">
 
-    <!-- ABOUT & WORKFLOW / SKILLS (2-Column Editorial Grid) -->
-    <section class="grid-two">
-      <article class="card about-card">
-        <h3 class="section-title">About Me</h3>
-        <p>
-          I am a BSIT student passionate about building clean, functional, and user-friendly web applications. 
-          I enjoy turning ideas into working systems—from designing the interface to handling databases and backend logic.
-        </p>
-        <p>
-          Currently focused on sharpening my full-stack web development skills and building practical projects for school, personal growth, and future OJT opportunities.
-        </p>
+    <!-- ========== ABOUT + SKILLS (bento) ========== -->
+    <section class="bento">
+      <article class="card about" id="about">
+        <h2 class="section-title">About</h2>
+        <p>Detail-oriented BSIT student with hands-on project experience in database management, network configuration, and system troubleshooting.</p>
+        <p>I have a strong background in team leadership, technical documentation, and cross-functional communication. I'm looking to apply my problem-solving skills to an IT Support or Database Administration internship.</p>
+        <p class="about-meta">Bachelor of Science in Information Technology<br>August 2024 – Present</p>
       </article>
 
-      <article class="card workflow-card">
-        <h3 class="section-title">Skills &amp; Process</h3>
-        <div class="steps-grid">
-          <div class="step">
-            <span class="pill">01</span>
-            <div>
-              <h4>Frontend</h4>
-              <p>HTML, CSS, JavaScript, Responsive UI</p>
-            </div>
+      <article class="card skills" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Databases &amp; Querying</h3>
+            <ul class="chips"><li>MySQL</li><li>Relational Design</li><li>ERD / RDM</li><li>3NF Normalization</li><li>Data Dictionaries</li><li>SQL Queries</li></ul>
           </div>
-          <div class="step">
-            <span class="pill">02</span>
-            <div>
-              <h4>Backend</h4>
-              <p>PHP, MySQL, CRUD Systems</p>
-            </div>
+          <div class="skill-group">
+            <h3>Systems &amp; IT Support</h3>
+            <ul class="chips"><li>System Configuration</li><li>Troubleshooting</li><li>Network Setup</li><li>Hardware/Software Integration</li><li>Windows OS</li></ul>
           </div>
-          <div class="step">
-            <span class="pill">03</span>
-            <div>
-              <h4>Tools</h4>
-              <p>Git, GitHub, VS Code, XAMPP</p>
-            </div>
+          <div class="skill-group">
+            <h3>Networking &amp; Infrastructure</h3>
+            <ul class="chips"><li>Cisco Packet Tracer</li><li>VLSM Subnetting</li><li>Network Topology</li><li>Server Configuration</li><li>DHCP</li></ul>
           </div>
-          <div class="step">
-            <span class="pill">04</span>
-            <div>
-              <h4>Goal</h4>
-              <p>Open for OJT &amp; collaborations</p>
-            </div>
+          <div class="skill-group">
+            <h3>Programming &amp; Web</h3>
+            <ul class="chips"><li>Java</li><li>C</li><li>PHP</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>OOP</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="chips"><li>XAMPP</li><li>Git / GitHub</li><li>VS Code</li><li>MySQL Workbench</li></ul>
           </div>
         </div>
       </article>
     </section>
 
-    <!-- FEATURED PROJECTS -->
-    <section class="projects-section">
-      <h3 class="section-title">Selected Projects</h3>
-      <div class="grid-two">
-        <article class="card project-card">
-          <div class="project-thumb">
-            <!-- Add a screenshot in assets/livestock.png later -->
-            <span>Project Screenshot</span>
-          </div>
-          <div class="project-info">
-            <h4>Livestock Pro</h4>
-            <p>A web-based management system built to track and organize livestock records efficiently.</p>
-            <div class="tags">
-              <span>PHP</span>
-              <span>MySQL</span>
-              <span>HTML/CSS</span>
-            </div>
-            <a class="project-link" href="https://github.com/jovie10-pixel" target="_blank">View on GitHub</a>
-          </div>
-        </article>
+    <!-- ========== PROJECTS ========== -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">Selected projects</h2>
+      <p class="section-intro">Select a project to read the details.</p>
 
-        <article class="card project-card">
-          <div class="project-thumb">
-            <span>Project Screenshot</span>
-          </div>
-          <div class="project-info">
-            <h4>Personal Portfolio</h4>
-            <p>An editorial cream-themed portfolio designed to showcase my BSIT projects, skills, and progress.</p>
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-            <a class="project-link" href="https://github.com/jovie10-pixel/funtanar_portfolio" target="_blank">View on GitHub</a>
-          </div>
-        </article>
+      <div class="project-list">
+        <!-- data-project matches a key in script.js (projects object) -->
+        <button class="card project-card reveal" data-project="iflair">
+          <span class="project-role">Database &amp; Systems Developer</span>
+          <span class="project-name">iFlair</span>
+          <span class="project-desc">Dental clinic management system with SMS notification.</span>
+          <ul class="chips"><li>MySQL</li><li>ERD/RDM</li><li>3NF</li><li>SQL</li></ul>
+        </button>
+
+        <button class="card project-card reveal" data-project="livestockpro">
+          <span class="project-role">Full-Stack Web &amp; Database Developer</span>
+          <span class="project-name">LivestockPro Tracker</span>
+          <span class="project-desc">Farm management app for livestock inventory, expenses, and ROI.</span>
+          <ul class="chips"><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </button>
+
+        <button class="card project-card reveal" data-project="campus-network">
+          <span class="project-role">Network Simulation Contributor</span>
+          <span class="project-name">Campus Network Infrastructure Design</span>
+          <span class="project-desc">Multi-building enterprise network simulated in Cisco Packet Tracer.</span>
+          <ul class="chips"><li>Packet Tracer</li><li>VLSM</li><li>DHCP</li><li>Routing</li></ul>
+        </button>
       </div>
     </section>
 
-    <!-- CONTACT / COLLABORATION -->
-    <section class="card contact-card">
-      <div class="contact-left">
-        <h3 class="section-title">Let's Connect</h3>
-        <p>Looking for an intern, collaborator, or someone to build a clean website? Feel free to reach out.</p>
-        <div class="contact-actions">
-          <a class="btn-primary" href="mailto:your.email@example.com">Send Email</a>
-          <a class="btn-outline" href="https://github.com/jovie10-pixel" target="_blank">GitHub Profile</a>
-        </div>
-      </div>
-      <div class="contact-right">
-        <p class="signature">Funtanar</p>
-        <p class="subtext">BSIT Student • Web Developer</p>
-      </div>
+    <!-- ========== EXPERIENCE: HACKATHON & LEADERSHIP ========== -->
+    <section class="experience" id="experience">
+      <h2 class="section-title">Hackathon &amp; leadership</h2>
+      <ol class="timeline">
+        <li class="card reveal">
+          <div class="tl-head">
+            <h3>NASA Space Apps Challenge Legazpi City</h3>
+            <span class="tl-date">2026</span>
+          </div>
+          <p class="tl-role">Researcher, Fact-Checker &amp; Full-Stack Contributor</p>
+          <p>Researched and fact-checked open NASA datasets, and helped with full-stack integration and GitHub collaboration to deliver a working prototype in 48 hours.</p>
+        </li>
+        <li class="card reveal">
+          <div class="tl-head">
+            <h3>College Student Council, BU College of Science</h3>
+            <span class="tl-date">2026 – Present</span>
+          </div>
+          <p class="tl-role">Junior Councilor, Finance Committee</p>
+          <p>Assist with budgeting, expense tracking, financial documentation, and receipt audits for college-wide events.</p>
+        </li>
+        <li class="card reveal">
+          <div class="tl-head">
+            <h3>Google Developer Groups on Campus, Bicol University</h3>
+            <span class="tl-date">2026 – Present</span>
+          </div>
+          <p class="tl-role">Member</p>
+          <p>Take part in developer workshops, tech talks, and peer learning sessions.</p>
+        </li>
+        <li class="card reveal">
+          <div class="tl-head">
+            <h3>The Pager Publication</h3>
+          </div>
+          <p class="tl-role">Copyreader &amp; Headline Writer</p>
+          <p>Edited technical and editorial articles for grammar, clarity, and conciseness under strict deadlines.</p>
+        </li>
+      </ol>
     </section>
-
   </main>
 
-  <footer class="footer">
-    <p>&copy; 2026 Funtanar. Built with HTML &amp; CSS.</p>
+  <!-- ========== CONTACT FOOTER ========== -->
+  <footer class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="contact-title">Let's talk about <em>internships</em> and projects.</h2>
+      <p>I'm open to IT Support and Database Administration internships, and to collaborating on web projects.</p>
+      <div class="contact-actions">
+        <a class="btn btn-solid" href="mailto:funtanarjovee@gmail.com">Email me</a>
+        <a class="btn btn-line" href="https://github.com/jovie10-pixel" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/jovelyn-funtanar-720940434/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="copyright">&copy; 2026 Jovelyn B. Funtanar</p>
+    </div>
   </footer>
 
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close project details">&times;</button>
+      <p class="project-role" id="modal-role"></p>
+      <h3 id="modal-title"></h3>
+      <ul class="modal-points" id="modal-points"></ul>
+      <ul class="chips" id="modal-stack"></ul>
+      <a class="btn btn-solid modal-link" id="modal-link" href="#" target="_blank" rel="noopener" hidden>View on GitHub</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
